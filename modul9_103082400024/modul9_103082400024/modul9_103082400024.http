@@ -4,3 +4,8 @@ GET {{modul9_103082400024_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{modul9_103082400024_HostAddress}}/Movie/
+Accept: application/json
+
+###
